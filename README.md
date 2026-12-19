@@ -40,6 +40,13 @@ VisionSort/
     ├── sample_crack.png
     └── sample_dent.png
 ```
+🚀 Live Demo
+
+Try VisionSort online:
+"Open VisionSort – Streamlit App" (https://siddhanthisaigayathri-visionsort-ind05-hackday2-app-8pp0nx.streamlit.app/)
+
+GitHub Source Code:
+"VisionSort – IND05 Repository" (https://github.com/siddhanthisaigayathri/VisionSort-IND05-HackDay2)
 
 ## Suggested GitHub repository description
 A software-based visual inspection and conveyor sorting simulation for DECODEP HACKDAY 2.0 challenge IND05.
