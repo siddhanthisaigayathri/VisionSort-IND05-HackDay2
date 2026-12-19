@@ -46,7 +46,7 @@ with st.sidebar:
     st.write("Decision threshold: 22.0 (demo scale)")
     st.markdown("---")
     st.markdown("**Demo samples**")
-    sample_dir = Path(__file__).parent / "samples"
+    sample_dir = Path(__file__).parent
     sample_names = {
         "Good component": "sample_good.png",
         "Surface scratch": "sample_scratch.png",
