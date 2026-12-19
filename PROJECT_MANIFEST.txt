@@ -1,0 +1,5 @@
+Project: VisionSort
+Challenge: DECODEP HACKDAY 2.0 IND05
+Prototype: Streamlit + OpenCV explainable visual anomaly baseline
+PPT: PPT/VisionSort_HackDay2_IND05.pptx
+Samples: samples/*.png
